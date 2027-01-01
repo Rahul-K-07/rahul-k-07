@@ -53,7 +53,7 @@ I'm a B.Tech graduate in **Artificial Intelligence & Machine Learning**, interes
 
 ### 🌿 [NicheAtlas — Unified Plant Traits Dashboard](https://github.com/Rahul-K-07/Crop-Dashboard)
 
-An interactive plant-traits exploration dashboard with a focus on organizing and visualizing plant characteristics.
+It's an interactive plant-traits exploration dashboard with a focus on organizing and visualizing plant characteristics.
 
 - Built with **Flask, Python, Pandas, Scikit-learn, Plotly, and JavaScript**
 - Organizes plant traits such as root type, growth form, leaf traits, reproductive traits, and stress adaptations
